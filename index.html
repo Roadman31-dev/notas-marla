@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#e8718d">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Notas de Marla</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Notas de Marla 🌷</h1>
+    <p id="mensaje"></p>
+  </header>
+
+  <form id="login" hidden>
+    <input id="correo" type="email" placeholder="Correo" autocomplete="username" required>
+    <input id="clave" type="password" placeholder="Contraseña" autocomplete="current-password" required>
+    <button class="principal">Entrar</button>
+    <p id="error" role="alert"></p>
+  </form>
+
+  <main id="app" hidden>
+    <form id="nota">
+      <input id="paciente" placeholder="Paciente (iniciales o folio)" required>
+      <input id="fecha" type="date" required>
+      <input id="dano" placeholder="Lesión / diagnóstico">
+      <label>Dolor: <b id="dolorValor">0</b>/10
+        <input id="dolor" type="range" min="0" max="10" value="0">
+      </label>
+      <div id="chips"></div>
+      <textarea id="ejercicios" rows="4" placeholder="Ejercicios (series y repeticiones)"></textarea>
+      <textarea id="obs" rows="3" placeholder="Observaciones / evolución"></textarea>
+      <button class="principal" id="guardar">Guardar nota</button>
+      <button type="button" id="cancelar">Limpiar</button>
+      <p id="estado" role="status"></p>
+    </form>
+
+    <input id="buscar" type="search" placeholder="Buscar paciente o lesión">
+    <label class="fila"><input id="pendientes" type="checkbox" checked> Solo las que faltan pasar a AgendaPro</label>
+    <ul id="lista"></ul>
+    <button id="salir">Cerrar sesión</button>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

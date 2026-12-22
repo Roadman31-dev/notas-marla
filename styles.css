@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0 auto; max-width: 560px; padding: 16px; font-family: system-ui, sans-serif;
+  background: #fff6f8; color: #3b2b30; }
+h1 { margin: 0; color: #c24b69; }
+#mensaje { background: #ffe1e9; padding: 12px; border-radius: 14px; }
+input, textarea, button { font: inherit; font-size: 16px; width: 100%; padding: 12px;
+  margin-bottom: 8px; border: 1px solid #f0c3ce; border-radius: 12px; background: #fff; color: inherit; }
+button { cursor: pointer; }
+.principal { background: #c24b69; color: #fff; border: 0; font-weight: 600; }
+#chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+#chips button { width: auto; margin: 0; padding: 6px 12px; font-size: 14px; }
+.fila { display: flex; gap: 8px; align-items: center; margin-bottom: 8px; }
+.fila input { width: auto; margin: 0; }
+ul { list-style: none; padding: 0; }
+li { background: #fff; border-radius: 14px; padding: 12px; margin-bottom: 10px; border: 1px solid #f0c3ce; }
+li pre { white-space: pre-wrap; font-family: inherit; margin: 0 0 8px; }
+li div { display: flex; gap: 6px; }
+li button { margin: 0; padding: 8px; font-size: 14px; }
